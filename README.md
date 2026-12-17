@@ -18,5 +18,5 @@ Want to collaborate on something cool with me? [Find me here](https://jorijn.com
 
 I joined Github **17** years ago.
 
-Since then, I pushed **5999** commits, opened **59** issues, submitted **93** pull
-requests, received **311** stars across **37** personal projects and contributed to **23** public repositories.
+Since then, I pushed **6003** commits, opened **59** issues, submitted **93** pull
+requests, received **311** stars across **38** personal projects and contributed to **23** public repositories.
